@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "beaconviewer",
+	"version": "${version}",
+	"name": "Beacon Viewer",
+	"description": "Scans for active beacons near the player and draws an outline of their effect radius.",
+	"authors": [
+		"fromai"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"beaconviewer.BeaconViewerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
